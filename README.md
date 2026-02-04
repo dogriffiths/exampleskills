@@ -1,4 +1,4 @@
-# ExampleSkills
+# Example Skills
 
 This repository contains a set of example **skill** files that can be used with Claude.ai and ChatGPT.
 
@@ -6,7 +6,7 @@ Claude currently supports installing skills so they are available in any chat. C
 
 ## Skills
 
-### Tasks to MS Project XML Converter
+### 1. tasks-to-msproject.skill: Tasks to MS Project XML Converter
 
 #### Description
 
@@ -64,3 +64,49 @@ id,name,duration,dependencies
 #### Output
 
 Generates `.xml` files that can be directly imported into Microsoft Project, Merlin Project, or any other tool that supports the MS Project XML format.
+
+---
+
+### 2. text-to-boxouts.skill: Text to Boxouts Skill
+
+**Transform long-form text into scannable visual summaries**
+
+This skill extracts key themes and insights from any text and presents them as beautifully styled "boxouts" (card panels) in HTML format. Perfect for creating cheat sheets, visual summaries, or digestible breakdowns of complex content.
+
+#### What It Does
+
+Analyzes text content and automatically:
+- Identifies 4-8 distinct themes or key points
+- Creates focused, scannable summaries for each theme
+- Generates a professional HTML page with color-coded cards
+- Applies modern, responsive styling with hover effects
+
+#### When to Use
+
+- **Summarize articles or documents** into key takeaways
+- **Create visual cheat sheets** from training materials or guides
+- **Transform meeting notes** into action-oriented summaries
+- **Break down complex topics** into digestible sections
+- **Generate shareable summaries** that look polished and professional
+
+#### Output Format
+
+Each boxout includes:
+- **Title**: Clear, specific heading (2-6 words)
+- **Subtitle**: Optional context or category
+- **Body**: Concise content using paragraphs, bullet points, or numbered steps
+- **Visual styling**: One of 8 color themes (green, purple, blue, orange, teal, pink, yellow, red)
+
+The result is a standalone HTML file that opens in any browser with no dependencies.
+
+#### Example Use Cases
+
+- Convert a 10-page report into 6 key insight cards
+- Turn whiteboard meeting notes into structured action items
+- Create a visual study guide from lecture notes
+- Summarize product documentation into quick reference cards
+- Extract highlights from research papers or articles
+
+---
+
+**Output**: Complete, browser-ready HTML files with inline CSS styling
